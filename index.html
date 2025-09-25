@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Page — Farahnoz Ahmadkhonova</title>
+  <style>
+    /* Page layout */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      margin: 10px 0 5px 0;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #666;
+    }
+
+    /* Navigation */
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      list-style: none;
+      padding: 15px 0;
+      background-color: #0073e6;
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main content / Contact form */
+    main {
+      max-width: 500px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      padding: 20px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    main h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    form input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form input[type="submit"] {
+      margin-top: 15px;
+      background-color: #0073e6;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    form input[type="submit"]:hover {
+      background-color: #005bb5;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+      background-color: #ffffff;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="student_ph.jpg" alt="My Photo">
+    <h1>Farahnoz Ahmadkhonova</h1>
+    <p>Hello! I am a sophomore Computer Science student at the University of Central Asia in Naryn campus. I enjoy reading and learning new things.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Twitter</a></li>
+      <li><a href="https://www.linkedin.com/in/farahnoz-ahmadkhonova-6a3b07330/">LinkedIn</a></li>
+      <li><a href="https://github.com/Farahnozzz">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Farahnoz Ahmadkhonova</p>
+  </footer>
+
+</body>
+</html>
